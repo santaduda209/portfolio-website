@@ -1,0 +1,1040 @@
+import svgPaths from "./svg-ei12l1niw2";
+import imgImageWellnessMeditationApp from "./0562e6e9beac7a649c16887571785aeed5a4ec6b.png";
+import imgImageEquestrianTrainingPlatform from "./bb212af779f89fd87fb652e055aa0fae16b47ecd.png";
+import imgImageBankingAppRedesign from "./3fee1b00e9ec86e4bf26bbd12cb9ed9f7ca26021.png";
+
+function Navigation1() {
+  return (
+    <div className="bg-[#1a2b4a] relative rounded-[12px] shrink-0 size-[40px]" data-name="Navigation">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex items-center justify-center pl-[13.523px] pr-[13.531px] relative size-full">
+        <p className="[word-break:break-word] font-['Libre_Baskerville:Bold',sans-serif] font-bold leading-[24px] relative shrink-0 text-[#f8f6f3] text-[16px] whitespace-nowrap">S</p>
+      </div>
+    </div>
+  );
+}
+
+function Navigation2() {
+  return (
+    <div className="flex-[1_0_0] h-[24px] min-w-px relative" data-name="Navigation">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid relative size-full">
+        <p className="[word-break:break-word] absolute font-['DM_Sans:Bold',sans-serif] font-bold leading-[24px] left-0 text-[#1a2b4a] text-[16px] top-[0.5px] whitespace-nowrap" style={{ fontVariationSettings: "'opsz' 14" }}>
+          Santa Duda
+        </p>
+      </div>
+    </div>
+  );
+}
+
+function Link() {
+  return (
+    <div className="h-[40px] relative shrink-0 w-[165.664px]" data-name="Link">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex gap-[12px] items-center relative size-full">
+        <Navigation1 />
+        <Navigation2 />
+      </div>
+    </div>
+  );
+}
+
+function Navigation3() {
+  return <div className="absolute bg-[#b87333] h-[2px] left-0 top-[38px] w-[44.828px]" data-name="Navigation" />;
+}
+
+function Link1() {
+  return (
+    <div className="absolute h-[40px] left-[76.83px] top-0 w-[45.125px]" data-name="Link">
+      <p className="[word-break:break-word] absolute font-['Inter:Regular',sans-serif] font-normal leading-[24px] left-0 not-italic text-[16px] text-[rgba(45,45,45,0.7)] top-[7px] whitespace-nowrap">About</p>
+    </div>
+  );
+}
+
+function Link2() {
+  return (
+    <div className="absolute h-[40px] left-[153.95px] top-0 w-[63.234px]" data-name="Link">
+      <p className="[word-break:break-word] absolute font-['Inter:Regular',sans-serif] font-normal leading-[24px] left-0 not-italic text-[16px] text-[rgba(45,45,45,0.7)] top-[7px] whitespace-nowrap">Portfolio</p>
+    </div>
+  );
+}
+
+function Link3() {
+  return (
+    <div className="absolute h-[40px] left-[249.19px] top-0 w-[59.406px]" data-name="Link">
+      <p className="[word-break:break-word] absolute font-['Inter:Regular',sans-serif] font-normal leading-[24px] left-0 not-italic text-[16px] text-[rgba(45,45,45,0.7)] top-[7px] whitespace-nowrap">Contact</p>
+    </div>
+  );
+}
+
+function Container1() {
+  return (
+    <div className="h-[40px] relative shrink-0 w-[308.594px]" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid relative size-full">
+        <p className="[word-break:break-word] absolute font-['Inter:Regular',sans-serif] font-normal leading-[24px] left-0 not-italic text-[#1a2b4a] text-[16px] top-[7px] whitespace-nowrap">Home</p>
+        <Navigation3 />
+        <Link1 />
+        <Link2 />
+        <Link3 />
+      </div>
+    </div>
+  );
+}
+
+function Container() {
+  return (
+    <div className="content-stretch flex h-[80px] items-center justify-between px-[32px] relative shrink-0 w-[1048px]" data-name="Container">
+      <Link />
+      <Container1 />
+    </div>
+  );
+}
+
+function Navigation() {
+  return (
+    <div className="absolute bg-[rgba(248,246,243,0.95)] content-stretch flex flex-col h-[81px] items-start left-0 pb-px top-0 w-[1048px]" data-name="Navigation">
+      <div aria-hidden="true" className="absolute border-[rgba(26,43,74,0.1)] border-b border-solid inset-0 pointer-events-none" />
+      <Container />
+    </div>
+  );
+}
+
+function Icon() {
+  return (
+    <div className="h-[656.195px] overflow-clip relative shrink-0 w-full" data-name="Icon">
+      <div className="absolute inset-[28.91%_3.04%_0_3.04%]" data-name="Vector">
+        <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 984.293 466.514">
+          <path d={svgPaths.p26898a80} fill="var(--fill-0, #1A2B4A)" id="Vector" opacity="0.1" />
+        </svg>
+      </div>
+      <div className="absolute bottom-0 left-[3.04%] right-[3.04%] top-1/2" data-name="Vector">
+        <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 984.293 328.098">
+          <path d={svgPaths.p251e9400} fill="var(--fill-0, #B87333)" id="Vector" opacity="0.05" />
+        </svg>
+      </div>
+    </div>
+  );
+}
+
+function Container2() {
+  return (
+    <div className="absolute content-stretch flex flex-col h-[656.195px] items-start left-0 opacity-10 top-0 w-[1048px]" data-name="Container">
+      <Icon />
+    </div>
+  );
+}
+
+function Heading() {
+  return (
+    <div className="absolute h-[144px] left-[187.16px] top-[172.09px] w-[673.688px]" data-name="Heading 1">
+      <div className="-translate-x-1/2 [word-break:break-word] absolute font-['DM_Sans:Bold',sans-serif] font-bold leading-[0] left-[337.5px] text-[#1a2b4a] text-[72px] text-center top-0 whitespace-nowrap" style={{ fontVariationSettings: "'opsz' 14" }}>
+        <p className="leading-[72px] mb-0">Crafting intuitive</p>
+        <p className="leading-[72px] text-[#b87333]">digital experiences</p>
+      </div>
+    </div>
+  );
+}
+
+function Paragraph() {
+  return (
+    <div className="absolute h-[64px] left-[188px] top-[340.09px] w-[672px]" data-name="Paragraph">
+      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Inter:Regular',sans-serif] font-normal leading-[32px] left-[336px] not-italic text-[24px] text-[rgba(45,45,45,0.8)] text-center top-[-1px] w-[672px]">Latvian UX/UI designer living in Switzerland, bringing clarity and elegance to every interface</p>
+    </div>
+  );
+}
+
+function Link4() {
+  return (
+    <div className="bg-[#1a2b4a] h-[48px] relative rounded-[16px] shrink-0 w-[174.5px]" data-name="Link">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex items-center justify-center px-[32px] py-[12px] relative size-full">
+        <p className="[word-break:break-word] font-['Inter:Medium',sans-serif] font-medium leading-[24px] not-italic relative shrink-0 text-[#f8f6f3] text-[16px] text-center whitespace-nowrap">View My Work</p>
+      </div>
+    </div>
+  );
+}
+
+function Link5() {
+  return (
+    <div className="bg-[#d4c4b0] h-[48px] relative rounded-[16px] shrink-0 w-[152.578px]" data-name="Link">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex items-center justify-center px-[32px] py-[12px] relative size-full">
+        <p className="[word-break:break-word] font-['Inter:Medium',sans-serif] font-medium leading-[24px] not-italic relative shrink-0 text-[#1a2b4a] text-[16px] text-center whitespace-nowrap">Contact Me</p>
+      </div>
+    </div>
+  );
+}
+
+function Container3() {
+  return (
+    <div className="absolute content-stretch flex gap-[16px] h-[48px] items-start justify-center left-[187.16px] px-[165.305px] top-[436.09px] w-[673.688px]" data-name="Container">
+      <Link4 />
+      <Link5 />
+    </div>
+  );
+}
+
+function Section() {
+  return (
+    <div className="h-[656.195px] overflow-clip relative shrink-0 w-full" style={{ backgroundImage: "linear-gradient(147.948deg, rgb(248, 246, 243) 0%, rgba(212, 196, 176, 0.1) 50%, rgba(125, 155, 132, 0.1) 100%)" }} data-name="Section">
+      <Container2 />
+      <Heading />
+      <Paragraph />
+      <Container3 />
+    </div>
+  );
+}
+
+function Container5() {
+  return (
+    <div className="[word-break:break-word] absolute h-[92px] left-0 text-center top-0 w-[984px] whitespace-nowrap" data-name="Container">
+      <p className="-translate-x-1/2 absolute font-['DM_Sans:Bold',sans-serif] font-bold leading-[48px] left-[491.66px] text-[#1a2b4a] text-[48px] top-[-0.5px]" style={{ fontVariationSettings: "'opsz' 14" }}>
+        Featured Projects
+      </p>
+      <p className="-translate-x-1/2 absolute font-['Inter:Regular',sans-serif] font-normal leading-[28px] left-[492.09px] not-italic text-[18px] text-[rgba(45,45,45,0.7)] top-[64px]">A selection of recent work showcasing user-centered design solutions</p>
+    </div>
+  );
+}
+
+function ImageWellnessMeditationApp() {
+  return (
+    <div className="h-[229.992px] relative shrink-0 w-full" data-name="Image (Wellness & Meditation App)">
+      <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImageWellnessMeditationApp} />
+    </div>
+  );
+}
+
+function ProjectCard() {
+  return (
+    <div className="bg-[rgba(212,196,176,0.2)] content-stretch flex flex-col h-[229.992px] items-start overflow-clip relative shrink-0 w-full" data-name="ProjectCard">
+      <ImageWellnessMeditationApp />
+    </div>
+  );
+}
+
+function Heading1() {
+  return (
+    <div className="absolute h-[56px] left-[24px] top-[24px] w-[258.664px]" data-name="Heading 3">
+      <p className="[word-break:break-word] absolute font-['DM_Sans:Bold',sans-serif] font-bold leading-[28px] left-0 text-[#1a2b4a] text-[20px] top-0 w-[259px]" style={{ fontVariationSettings: "'opsz' 14" }}>
+        Weather App
+      </p>
+    </div>
+  );
+}
+
+function Paragraph1() {
+  return (
+    <div className="absolute h-[48px] left-[24px] overflow-clip top-[88px] w-[258.664px]" data-name="Paragraph">
+      <p className="[word-break:break-word] absolute font-['Inter:Regular',sans-serif] font-normal leading-[24px] left-0 not-italic text-[16px] text-[rgba(45,45,45,0.7)] top-[-1px] w-[259px]">Discover a reliable and user-friendly weather app.</p>
+    </div>
+  );
+}
+
+function Text() {
+  return (
+    <div className="absolute bg-[rgba(212,196,176,0.3)] h-[28px] left-[24px] rounded-[16777200px] top-[152px] w-[99.305px]" data-name="Text">
+      <p className="[word-break:break-word] absolute font-['Inter:Regular',sans-serif] font-normal leading-[20px] left-[12px] not-italic text-[#1a2b4a] text-[14px] top-[4.5px] whitespace-nowrap">Mobile App</p>
+    </div>
+  );
+}
+
+function Text1() {
+  return (
+    <div className="absolute bg-[rgba(212,196,176,0.3)] h-[28px] left-[131.3px] rounded-[16777200px] top-[152px] w-[109.742px]" data-name="Text">
+      <p className="[word-break:break-word] absolute font-['Inter:Regular',sans-serif] font-normal leading-[20px] left-[12px] not-italic text-[#1a2b4a] text-[14px] top-[4.5px] whitespace-nowrap">UX Research</p>
+    </div>
+  );
+}
+
+function Text2() {
+  return (
+    <div className="absolute bg-[rgba(212,196,176,0.3)] h-[28px] left-[24px] rounded-[16777200px] top-[188px] w-[88.023px]" data-name="Text">
+      <p className="[word-break:break-word] absolute font-['Inter:Regular',sans-serif] font-normal leading-[20px] left-[12px] not-italic text-[#1a2b4a] text-[14px] top-[4.5px] whitespace-nowrap">UI Design</p>
+    </div>
+  );
+}
+
+function Text3() {
+  return (
+    <div className="h-[20px] relative shrink-0 w-[109.969px]" data-name="Text">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid relative size-full">
+        <p className="[word-break:break-word] absolute font-['Inter:Medium',sans-serif] font-medium leading-[20px] left-0 not-italic text-[#b87333] text-[14px] top-[0.5px] whitespace-nowrap">View case study</p>
+      </div>
+    </div>
+  );
+}
+
+function Icon1() {
+  return (
+    <div className="relative shrink-0 size-[16px]" data-name="Icon">
+      <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 16 16">
+        <g id="Icon">
+          <path d="M3.33333 8H12.6667" id="Vector" stroke="var(--stroke-0, #B87333)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.33333" />
+          <path d={svgPaths.p1d405500} id="Vector_2" stroke="var(--stroke-0, #B87333)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.33333" />
+        </g>
+      </svg>
+    </div>
+  );
+}
+
+function Container7() {
+  return (
+    <div className="absolute content-stretch flex gap-[8px] h-[20px] items-center left-[24px] top-[232px] w-[258.664px]" data-name="Container">
+      <Text3 />
+      <Icon1 />
+    </div>
+  );
+}
+
+function ProjectCard1() {
+  return (
+    <div className="h-[276px] relative shrink-0 w-full" data-name="ProjectCard">
+      <Heading1 />
+      <Paragraph1 />
+      <Text />
+      <Text1 />
+      <Text2 />
+      <Container7 />
+    </div>
+  );
+}
+
+function Link6() {
+  return (
+    <div className="absolute bg-white content-stretch flex flex-col h-[505.992px] items-start left-0 overflow-clip rounded-[16px] shadow-[0px_1px_3px_0px_rgba(0,0,0,0.1),0px_1px_2px_-1px_rgba(0,0,0,0.1)] top-0 w-[306.664px]" data-name="Link">
+      <ProjectCard />
+      <ProjectCard1 />
+    </div>
+  );
+}
+
+function ImageEquestrianTrainingPlatform() {
+  return (
+    <div className="h-[229.992px] relative shrink-0 w-full" data-name="Image (Equestrian Training Platform)">
+      <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImageEquestrianTrainingPlatform} />
+    </div>
+  );
+}
+
+function ProjectCard2() {
+  return (
+    <div className="bg-[rgba(212,196,176,0.2)] content-stretch flex flex-col h-[229.992px] items-start overflow-clip relative shrink-0 w-full" data-name="ProjectCard">
+      <ImageEquestrianTrainingPlatform />
+    </div>
+  );
+}
+
+function Heading2() {
+  return (
+    <div className="absolute h-[56px] left-[24px] top-[24px] w-[258.664px]" data-name="Heading 3">
+      <p className="[word-break:break-word] absolute font-['DM_Sans:Bold',sans-serif] font-bold leading-[28px] left-0 text-[#1a2b4a] text-[20px] top-0 w-[259px]" style={{ fontVariationSettings: "'opsz' 14" }}>
+        The Baltic Sea project
+      </p>
+    </div>
+  );
+}
+
+function Paragraph2() {
+  return (
+    <div className="absolute h-[48px] left-[24px] overflow-clip top-[88px] w-[258.664px]" data-name="Paragraph">
+      <p className="[word-break:break-word] absolute font-['Inter:Regular',sans-serif] font-normal leading-[24px] left-0 not-italic text-[16px] text-[rgba(45,45,45,0.7)] top-[-1px] w-[259px]">Discover the wonders of the Baltic Sea.</p>
+    </div>
+  );
+}
+
+function Text4() {
+  return (
+    <div className="absolute bg-[rgba(212,196,176,0.3)] h-[28px] left-[24px] rounded-[16777200px] top-[152px] w-[84.563px]" data-name="Text">
+      <p className="[word-break:break-word] absolute font-['Inter:Regular',sans-serif] font-normal leading-[20px] left-[12px] not-italic text-[#1a2b4a] text-[14px] top-[4.5px] whitespace-nowrap">Web App</p>
+    </div>
+  );
+}
+
+function Text5() {
+  return (
+    <div className="absolute bg-[rgba(212,196,176,0.3)] h-[28px] left-[116.34px] rounded-[16777200px] top-[151.81px] w-[111px]" data-name="Text">
+      <p className="[word-break:break-word] absolute font-['Inter:Regular',sans-serif] font-normal leading-[20px] left-[12px] not-italic text-[#1a2b4a] text-[14px] top-[4.5px] whitespace-nowrap">Tourist guide</p>
+    </div>
+  );
+}
+
+function Text6() {
+  return (
+    <div className="absolute bg-[rgba(212,196,176,0.3)] h-[28px] left-[24px] rounded-[16777200px] top-[188px] w-[62.18px]" data-name="Text">
+      <p className="[word-break:break-word] absolute font-['Inter:Regular',sans-serif] font-normal leading-[20px] left-[12px] not-italic text-[#1a2b4a] text-[14px] top-[4.5px] whitespace-nowrap">Video</p>
+    </div>
+  );
+}
+
+function Text7() {
+  return (
+    <div className="h-[20px] relative shrink-0 w-[109.969px]" data-name="Text">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid relative size-full">
+        <p className="[word-break:break-word] absolute font-['Inter:Medium',sans-serif] font-medium leading-[20px] left-0 not-italic text-[#b87333] text-[14px] top-[0.5px] whitespace-nowrap">View case study</p>
+      </div>
+    </div>
+  );
+}
+
+function Icon2() {
+  return (
+    <div className="relative shrink-0 size-[16px]" data-name="Icon">
+      <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 16 16">
+        <g id="Icon">
+          <path d="M3.33333 8H12.6667" id="Vector" stroke="var(--stroke-0, #B87333)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.33333" />
+          <path d={svgPaths.p1d405500} id="Vector_2" stroke="var(--stroke-0, #B87333)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.33333" />
+        </g>
+      </svg>
+    </div>
+  );
+}
+
+function Container8() {
+  return (
+    <div className="absolute content-stretch flex gap-[8px] h-[20px] items-center left-[24px] top-[232px] w-[258.664px]" data-name="Container">
+      <Text7 />
+      <Icon2 />
+    </div>
+  );
+}
+
+function ProjectCard3() {
+  return (
+    <div className="h-[276px] relative shrink-0 w-full" data-name="ProjectCard">
+      <Heading2 />
+      <Paragraph2 />
+      <Text4 />
+      <Text5 />
+      <Text6 />
+      <Container8 />
+    </div>
+  );
+}
+
+function Link7() {
+  return (
+    <div className="absolute bg-white content-stretch flex flex-col h-[505.992px] items-start left-[338.66px] overflow-clip rounded-[16px] shadow-[0px_1px_3px_0px_rgba(0,0,0,0.1),0px_1px_2px_-1px_rgba(0,0,0,0.1)] top-0 w-[306.664px]" data-name="Link">
+      <ProjectCard2 />
+      <ProjectCard3 />
+    </div>
+  );
+}
+
+function ImageBankingAppRedesign() {
+  return (
+    <div className="h-[229.992px] relative shrink-0 w-full" data-name="Image (Banking App Redesign)">
+      <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none size-full" src={imgImageBankingAppRedesign} />
+    </div>
+  );
+}
+
+function ProjectCard4() {
+  return (
+    <div className="bg-[rgba(212,196,176,0.2)] content-stretch flex flex-col h-[229.992px] items-start overflow-clip relative shrink-0 w-full" data-name="ProjectCard">
+      <ImageBankingAppRedesign />
+    </div>
+  );
+}
+
+function Heading3() {
+  return (
+    <div className="absolute h-[28px] left-[24px] top-[24px] w-[258.664px]" data-name="Heading 3">
+      <p className="[word-break:break-word] absolute font-['DM_Sans:Bold',sans-serif] font-bold leading-[28px] left-0 text-[#1a2b4a] text-[20px] top-0 whitespace-nowrap" style={{ fontVariationSettings: "'opsz' 14" }}>{`Showjumping Project `}</p>
+    </div>
+  );
+}
+
+function Paragraph3() {
+  return (
+    <div className="absolute h-[48px] left-[24px] overflow-clip top-[60px] w-[258.664px]" data-name="Paragraph">
+      <p className="[word-break:break-word] absolute font-['Inter:Regular',sans-serif] font-normal leading-[24px] left-0 not-italic text-[16px] text-[rgba(45,45,45,0.7)] top-[-1px] w-[259px]">Dive into the exciting world of showjumping with a website.</p>
+    </div>
+  );
+}
+
+function Text8() {
+  return (
+    <div className="absolute bg-[rgba(212,196,176,0.3)] h-[28px] left-[24px] rounded-[16777200px] top-[124px] w-[99.305px]" data-name="Text">
+      <p className="[word-break:break-word] absolute font-['Inter:Regular',sans-serif] font-normal leading-[20px] left-[12px] not-italic text-[#1a2b4a] text-[14px] top-[4.5px] whitespace-nowrap">Web App</p>
+    </div>
+  );
+}
+
+function Text9() {
+  return (
+    <div className="absolute bg-[rgba(212,196,176,0.3)] h-[28px] left-[131.67px] rounded-[16777200px] top-[123.81px] w-[135px]" data-name="Text">
+      <p className="[word-break:break-word] absolute font-['Inter:Regular',sans-serif] font-normal leading-[20px] left-[12px] not-italic text-[#1a2b4a] text-[14px] top-[4.5px] whitespace-nowrap">Dark/light theme</p>
+    </div>
+  );
+}
+
+function Text10() {
+  return (
+    <div className="absolute bg-[rgba(212,196,176,0.3)] h-[28px] left-[24px] rounded-[16777200px] top-[160px] w-[107.453px]" data-name="Text">
+      <p className="[word-break:break-word] absolute font-['Inter:Regular',sans-serif] font-normal leading-[20px] left-[12px] not-italic text-[#1a2b4a] text-[14px] top-[4.5px] whitespace-nowrap">Accessibility</p>
+    </div>
+  );
+}
+
+function Text11() {
+  return (
+    <div className="h-[20px] relative shrink-0 w-[109.969px]" data-name="Text">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid relative size-full">
+        <p className="[word-break:break-word] absolute font-['Inter:Medium',sans-serif] font-medium leading-[20px] left-0 not-italic text-[#b87333] text-[14px] top-[0.5px] whitespace-nowrap">View case study</p>
+      </div>
+    </div>
+  );
+}
+
+function Icon3() {
+  return (
+    <div className="relative shrink-0 size-[16px]" data-name="Icon">
+      <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 16 16">
+        <g id="Icon">
+          <path d="M3.33333 8H12.6667" id="Vector" stroke="var(--stroke-0, #B87333)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.33333" />
+          <path d={svgPaths.p1d405500} id="Vector_2" stroke="var(--stroke-0, #B87333)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.33333" />
+        </g>
+      </svg>
+    </div>
+  );
+}
+
+function Container9() {
+  return (
+    <div className="absolute content-stretch flex gap-[8px] h-[20px] items-center left-[24px] top-[204px] w-[258.664px]" data-name="Container">
+      <Text11 />
+      <Icon3 />
+    </div>
+  );
+}
+
+function ProjectCard5() {
+  return (
+    <div className="h-[248px] relative shrink-0 w-full" data-name="ProjectCard">
+      <Heading3 />
+      <Paragraph3 />
+      <Text8 />
+      <Text9 />
+      <Text10 />
+      <Container9 />
+    </div>
+  );
+}
+
+function Link8() {
+  return (
+    <div className="absolute bg-white content-stretch flex flex-col h-[505.992px] items-start left-[677.33px] overflow-clip rounded-[16px] shadow-[0px_1px_3px_0px_rgba(0,0,0,0.1),0px_1px_2px_-1px_rgba(0,0,0,0.1)] top-0 w-[306.664px]" data-name="Link">
+      <ProjectCard4 />
+      <ProjectCard5 />
+    </div>
+  );
+}
+
+function Container6() {
+  return (
+    <div className="absolute h-[505.992px] left-0 top-[156px] w-[984px]" data-name="Container">
+      <Link6 />
+      <Link7 />
+      <Link8 />
+    </div>
+  );
+}
+
+function Link9() {
+  return (
+    <div className="h-[52px] relative rounded-[16px] shrink-0 w-full" data-name="Link">
+      <div aria-hidden="true" className="absolute border-2 border-[#1a2b4a] border-solid inset-0 pointer-events-none rounded-[16px]" />
+      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Inter:Medium',sans-serif] font-medium leading-[24px] left-[94px] not-italic text-[#1a2b4a] text-[16px] text-center top-[13px] whitespace-nowrap">See All Projects</p>
+    </div>
+  );
+}
+
+function Container10() {
+  return (
+    <div className="absolute content-stretch flex flex-col h-[52px] items-start left-0 px-[398.273px] top-[709.99px] w-[984px]" data-name="Container">
+      <Link9 />
+    </div>
+  );
+}
+
+function Container4() {
+  return (
+    <div className="h-[761.992px] relative shrink-0 w-full" data-name="Container">
+      <Container5 />
+      <Container6 />
+      <Container10 />
+    </div>
+  );
+}
+
+function Section1() {
+  return (
+    <div className="bg-white h-[921.992px] relative shrink-0 w-full" data-name="Section">
+      <div className="content-stretch flex flex-col items-start pt-[80px] px-[32px] relative size-full">
+        <Container4 />
+      </div>
+    </div>
+  );
+}
+
+function Container12() {
+  return (
+    <div className="[word-break:break-word] h-[92px] relative shrink-0 text-center w-full whitespace-nowrap" data-name="Container">
+      <p className="-translate-x-1/2 absolute font-['DM_Sans:Bold',sans-serif] font-bold leading-[48px] left-[492.09px] text-[#1a2b4a] text-[48px] top-[-0.5px]" style={{ fontVariationSettings: "'opsz' 14" }}>{`Skills & Expertise`}</p>
+      <p className="-translate-x-1/2 absolute font-['Inter:Regular',sans-serif] font-normal leading-[28px] left-[492.18px] not-italic text-[18px] text-[rgba(45,45,45,0.7)] top-[64px]">A holistic approach to UX/UI design, from research to final implementation</p>
+    </div>
+  );
+}
+
+function Icon4() {
+  return (
+    <div className="relative shrink-0 size-[32px]" data-name="Icon">
+      <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 32 32">
+        <g id="Icon">
+          <path d={svgPaths.p27fd0e80} id="Vector" stroke="var(--stroke-0, #1A2B4A)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.66667" />
+          <path d="M28 28L22.2667 22.2667" id="Vector_2" stroke="var(--stroke-0, #1A2B4A)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.66667" />
+        </g>
+      </svg>
+    </div>
+  );
+}
+
+function Container15() {
+  return (
+    <div className="absolute bg-[rgba(212,196,176,0.3)] content-stretch flex items-center justify-center left-[79px] px-[16px] rounded-[16777200px] size-[64px] top-[32px]" data-name="Container">
+      <Icon4 />
+    </div>
+  );
+}
+
+function Heading4() {
+  return (
+    <div className="absolute h-[28px] left-[32px] top-[112px] w-[158px]" data-name="Heading 3">
+      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['DM_Sans:Bold',sans-serif] font-bold leading-[28px] left-[79.11px] text-[#1a2b4a] text-[20px] text-center top-0 whitespace-nowrap" style={{ fontVariationSettings: "'opsz' 14" }}>
+        UX Research
+      </p>
+    </div>
+  );
+}
+
+function Paragraph4() {
+  return (
+    <div className="absolute h-[72px] left-[32px] top-[148px] w-[158px]" data-name="Paragraph">
+      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Inter:Regular',sans-serif] font-normal leading-[24px] left-[79px] not-italic text-[16px] text-[rgba(45,45,45,0.7)] text-center top-[-1px] w-[158px]">User interviews, personas, journey mapping</p>
+    </div>
+  );
+}
+
+function Container14() {
+  return (
+    <div className="absolute bg-white drop-shadow-[0px_1px_1.5px_rgba(0,0,0,0.1),0px_1px_1px_rgba(0,0,0,0.1)] h-[252px] left-0 rounded-[16px] top-0 w-[222px]" data-name="Container">
+      <Container15 />
+      <Heading4 />
+      <Paragraph4 />
+    </div>
+  );
+}
+
+function Icon5() {
+  return (
+    <div className="relative shrink-0 size-[32px]" data-name="Icon">
+      <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 32 32">
+        <g id="Icon">
+          <path d={svgPaths.p1472ee70} id="Vector" stroke="var(--stroke-0, #1A2B4A)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.66667" />
+        </g>
+      </svg>
+    </div>
+  );
+}
+
+function Container17() {
+  return (
+    <div className="absolute bg-[rgba(212,196,176,0.3)] content-stretch flex items-center justify-center left-[79px] px-[16px] rounded-[16777200px] size-[64px] top-[32px]" data-name="Container">
+      <Icon5 />
+    </div>
+  );
+}
+
+function Heading5() {
+  return (
+    <div className="absolute h-[28px] left-[32px] top-[112px] w-[158px]" data-name="Heading 3">
+      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['DM_Sans:Bold',sans-serif] font-bold leading-[28px] left-[79.09px] text-[#1a2b4a] text-[20px] text-center top-0 whitespace-nowrap" style={{ fontVariationSettings: "'opsz' 14" }}>
+        Wireframing
+      </p>
+    </div>
+  );
+}
+
+function Paragraph5() {
+  return (
+    <div className="absolute h-[48px] left-[32px] top-[148px] w-[158px]" data-name="Paragraph">
+      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Inter:Regular',sans-serif] font-normal leading-[24px] left-[79px] not-italic text-[16px] text-[rgba(45,45,45,0.7)] text-center top-[-1px] w-[158px]">Low to high-fidelity prototypes</p>
+    </div>
+  );
+}
+
+function Container16() {
+  return (
+    <div className="absolute bg-white drop-shadow-[0px_1px_1.5px_rgba(0,0,0,0.1),0px_1px_1px_rgba(0,0,0,0.1)] h-[252px] left-[254px] rounded-[16px] top-0 w-[222px]" data-name="Container">
+      <Container17 />
+      <Heading5 />
+      <Paragraph5 />
+    </div>
+  );
+}
+
+function Icon6() {
+  return (
+    <div className="relative shrink-0 size-[32px]" data-name="Icon">
+      <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 32 32">
+        <g id="Icon">
+          <path d={svgPaths.p29be2880} fill="var(--fill-0, #1A2B4A)" id="Vector" stroke="var(--stroke-0, #1A2B4A)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.66667" />
+          <path d={svgPaths.pd3e9900} fill="var(--fill-0, #1A2B4A)" id="Vector_2" stroke="var(--stroke-0, #1A2B4A)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.66667" />
+          <path d={svgPaths.p1e3a1ef0} fill="var(--fill-0, #1A2B4A)" id="Vector_3" stroke="var(--stroke-0, #1A2B4A)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.66667" />
+          <path d={svgPaths.p3b1e3600} fill="var(--fill-0, #1A2B4A)" id="Vector_4" stroke="var(--stroke-0, #1A2B4A)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.66667" />
+          <path d={svgPaths.p3dac8d00} id="Vector_5" stroke="var(--stroke-0, #1A2B4A)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.66667" />
+        </g>
+      </svg>
+    </div>
+  );
+}
+
+function Container19() {
+  return (
+    <div className="absolute bg-[rgba(212,196,176,0.3)] content-stretch flex items-center justify-center left-[79px] px-[16px] rounded-[16777200px] size-[64px] top-[32px]" data-name="Container">
+      <Icon6 />
+    </div>
+  );
+}
+
+function Heading6() {
+  return (
+    <div className="absolute h-[28px] left-[32px] top-[112px] w-[158px]" data-name="Heading 3">
+      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['DM_Sans:Bold',sans-serif] font-bold leading-[28px] left-[79.28px] text-[#1a2b4a] text-[20px] text-center top-0 whitespace-nowrap" style={{ fontVariationSettings: "'opsz' 14" }}>
+        UI Design
+      </p>
+    </div>
+  );
+}
+
+function Paragraph6() {
+  return (
+    <div className="absolute h-[72px] left-[32px] top-[148px] w-[158px]" data-name="Paragraph">
+      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Inter:Regular',sans-serif] font-normal leading-[24px] left-[79px] not-italic text-[16px] text-[rgba(45,45,45,0.7)] text-center top-[-1px] w-[158px]">Visual design, design systems, branding</p>
+    </div>
+  );
+}
+
+function Container18() {
+  return (
+    <div className="absolute bg-white drop-shadow-[0px_1px_1.5px_rgba(0,0,0,0.1),0px_1px_1px_rgba(0,0,0,0.1)] h-[252px] left-[508px] rounded-[16px] top-0 w-[222px]" data-name="Container">
+      <Container19 />
+      <Heading6 />
+      <Paragraph6 />
+    </div>
+  );
+}
+
+function Icon7() {
+  return (
+    <div className="relative shrink-0 size-[32px]" data-name="Icon">
+      <svg className="absolute block inset-0 size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 32 32">
+        <g id="Icon">
+          <path d={svgPaths.p36b63400} id="Vector" stroke="var(--stroke-0, #1A2B4A)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.66667" />
+          <path d={svgPaths.p3e7f6900} id="Vector_2" stroke="var(--stroke-0, #1A2B4A)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.66667" />
+          <path d={svgPaths.p28640b00} id="Vector_3" stroke="var(--stroke-0, #1A2B4A)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.66667" />
+        </g>
+      </svg>
+    </div>
+  );
+}
+
+function Container21() {
+  return (
+    <div className="absolute bg-[rgba(212,196,176,0.3)] content-stretch flex items-center justify-center left-[79px] px-[16px] rounded-[16777200px] size-[64px] top-[32px]" data-name="Container">
+      <Icon7 />
+    </div>
+  );
+}
+
+function Heading7() {
+  return (
+    <div className="absolute h-[28px] left-[32px] top-[112px] w-[158px]" data-name="Heading 3">
+      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['DM_Sans:Bold',sans-serif] font-bold leading-[28px] left-[79.05px] text-[#1a2b4a] text-[20px] text-center top-0 whitespace-nowrap" style={{ fontVariationSettings: "'opsz' 14" }}>
+        Prototyping
+      </p>
+    </div>
+  );
+}
+
+function Paragraph7() {
+  return (
+    <div className="absolute h-[48px] left-[32px] top-[148px] w-[158px]" data-name="Paragraph">
+      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Inter:Regular',sans-serif] font-normal leading-[24px] left-[79px] not-italic text-[16px] text-[rgba(45,45,45,0.7)] text-center top-[-1px] w-[158px]">Interactive prototypes in Figma</p>
+    </div>
+  );
+}
+
+function Container20() {
+  return (
+    <div className="absolute bg-white drop-shadow-[0px_1px_1.5px_rgba(0,0,0,0.1),0px_1px_1px_rgba(0,0,0,0.1)] h-[252px] left-[762px] rounded-[16px] top-0 w-[222px]" data-name="Container">
+      <Container21 />
+      <Heading7 />
+      <Paragraph7 />
+    </div>
+  );
+}
+
+function Container13() {
+  return (
+    <div className="h-[252px] relative shrink-0 w-full" data-name="Container">
+      <Container14 />
+      <Container16 />
+      <Container18 />
+      <Container20 />
+    </div>
+  );
+}
+
+function Container11() {
+  return (
+    <div className="content-stretch flex flex-col gap-[64px] h-[408px] items-start relative shrink-0 w-full" data-name="Container">
+      <Container12 />
+      <Container13 />
+    </div>
+  );
+}
+
+function Section2() {
+  return (
+    <div className="h-[568px] relative shrink-0 w-full" style={{ backgroundImage: "linear-gradient(rgb(248, 246, 243) 0%, rgb(250, 248, 246) 25%, rgb(251, 250, 249) 50%, rgb(253, 253, 252) 75%, rgb(255, 255, 255) 100%)" }} data-name="Section">
+      <div className="content-stretch flex flex-col items-start pt-[80px] px-[32px] relative size-full">
+        <Container11 />
+      </div>
+    </div>
+  );
+}
+
+function MainContent() {
+  return (
+    <div className="absolute content-stretch flex flex-col h-[2146.188px] items-start left-0 top-[81px] w-[1048px]" data-name="Main Content">
+      <Section />
+      <Section1 />
+      <Section2 />
+    </div>
+  );
+}
+
+function Paragraph8() {
+  return (
+    <div className="h-[28px] relative shrink-0 w-full" data-name="Paragraph">
+      <p className="[word-break:break-word] absolute font-['DM_Sans:9pt_Regular',sans-serif] font-normal leading-[28px] left-0 text-[#f8f6f3] text-[18px] top-0 whitespace-nowrap" style={{ fontVariationSettings: "'opsz' 9" }}>
+        Santa Duda
+      </p>
+    </div>
+  );
+}
+
+function Paragraph9() {
+  return (
+    <div className="h-[20px] relative shrink-0 w-full" data-name="Paragraph">
+      <p className="[word-break:break-word] absolute font-['Inter:Regular',sans-serif] font-normal leading-[20px] left-0 not-italic text-[#d4c4b0] text-[14px] top-[0.5px] whitespace-nowrap">UX/UI Designer based in Switzerland</p>
+    </div>
+  );
+}
+
+function Container24() {
+  return (
+    <div className="h-[52px] relative shrink-0 w-[244.32px]" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col gap-[4px] items-start relative size-full">
+        <Paragraph8 />
+        <Paragraph9 />
+      </div>
+    </div>
+  );
+}
+
+function Icon8() {
+  return (
+    <div className="h-[20px] overflow-clip relative shrink-0 w-full" data-name="Icon">
+      <div className="absolute inset-[33.33%_8.33%_12.5%_41.67%]" data-name="Vector">
+        <div className="absolute inset-[-7.69%_-8.33%]">
+          <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 11.6667 12.5">
+            <path d={svgPaths.p21836480} id="Vector" stroke="var(--stroke-0, #F8F6F3)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.66667" />
+          </svg>
+        </div>
+      </div>
+      <div className="absolute bottom-[12.5%] left-[8.33%] right-3/4 top-[37.5%]" data-name="Vector">
+        <div className="absolute inset-[-8.33%_-25%]">
+          <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 5 11.6667">
+            <path d={svgPaths.p1a426680} id="Vector" stroke="var(--stroke-0, #F8F6F3)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.66667" />
+          </svg>
+        </div>
+      </div>
+      <div className="absolute bottom-3/4 left-[8.33%] right-3/4 top-[8.33%]" data-name="Vector">
+        <div className="absolute inset-[-25%]">
+          <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 5 5">
+            <path d={svgPaths.p29efb800} id="Vector" stroke="var(--stroke-0, #F8F6F3)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.66667" />
+          </svg>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function LinkLinkedIn() {
+  return (
+    <div className="relative shrink-0 size-[36px]" data-name="Link - LinkedIn">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start pt-[8px] px-[8px] relative size-full">
+        <Icon8 />
+      </div>
+    </div>
+  );
+}
+
+function Icon9() {
+  return (
+    <div className="h-[20px] overflow-clip relative shrink-0 w-full" data-name="Icon">
+      <div className="absolute inset-[16.67%_8.33%]" data-name="Vector">
+        <div className="absolute inset-[-6.25%_-5%]">
+          <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 18.3333 15">
+            <path d={svgPaths.p2b3c0500} id="Vector" stroke="var(--stroke-0, #F8F6F3)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.66667" />
+          </svg>
+        </div>
+      </div>
+      <div className="absolute inset-[29.17%_8.33%_45.85%_8.33%]" data-name="Vector">
+        <div className="absolute inset-[-16.68%_-5%]">
+          <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 18.3335 6.66345">
+            <path d={svgPaths.p38f0cf80} id="Vector" stroke="var(--stroke-0, #F8F6F3)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.66667" />
+          </svg>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function LinkEmail() {
+  return (
+    <div className="relative shrink-0 size-[36px]" data-name="Link - Email">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start pt-[8px] px-[8px] relative size-full">
+        <Icon9 />
+      </div>
+    </div>
+  );
+}
+
+function Icon10() {
+  return (
+    <div className="h-[20px] overflow-clip relative shrink-0 w-full" data-name="Icon">
+      <div className="absolute inset-[8.33%]" data-name="Vector">
+        <div className="absolute inset-[-5%]">
+          <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 18.3333 18.3333">
+            <path d={svgPaths.p1aaf0300} id="Vector" stroke="var(--stroke-0, #F8F6F3)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.66667" />
+          </svg>
+        </div>
+      </div>
+      <div className="absolute inset-[33.15%_33.15%_33.51%_33.51%]" data-name="Vector">
+        <div className="absolute inset-[-12.5%]">
+          <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 8.33334 8.33334">
+            <path d={svgPaths.p1a50b2f0} id="Vector" stroke="var(--stroke-0, #F8F6F3)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.66667" />
+          </svg>
+        </div>
+      </div>
+      <div className="absolute inset-[27.08%_27.04%_72.92%_72.92%]" data-name="Vector">
+        <div className="absolute inset-[-0.83px]">
+          <svg className="block size-full" fill="none" preserveAspectRatio="none" viewBox="0 0 1.675 1.66667">
+            <path d="M0.833333 0.833333H0.841667" id="Vector" stroke="var(--stroke-0, #F8F6F3)" strokeLinecap="round" strokeLinejoin="round" strokeWidth="1.66667" />
+          </svg>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function LinkInstagram() {
+  return (
+    <div className="flex-[1_0_0] h-[36px] min-w-px relative" data-name="Link - Instagram">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col items-start pt-[8px] px-[8px] relative size-full">
+        <Icon10 />
+      </div>
+    </div>
+  );
+}
+
+function Container25() {
+  return (
+    <div className="h-[36px] relative shrink-0 w-[156px]" data-name="Container">
+      <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex gap-[24px] items-center relative size-full">
+        <LinkLinkedIn />
+        <LinkEmail />
+        <LinkInstagram />
+      </div>
+    </div>
+  );
+}
+
+function Container23() {
+  return (
+    <div className="content-stretch flex h-[52px] items-center justify-between relative shrink-0 w-full" data-name="Container">
+      <Container24 />
+      <Container25 />
+    </div>
+  );
+}
+
+function Paragraph10() {
+  return (
+    <div className="h-[20px] relative shrink-0 w-full" data-name="Paragraph">
+      <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Inter:Regular',sans-serif] font-normal leading-[20px] left-[491.94px] not-italic text-[#d4c4b0] text-[14px] text-center top-[0.5px] whitespace-nowrap">© 2026 Santa Duda. All rights reserved.</p>
+    </div>
+  );
+}
+
+function Container26() {
+  return (
+    <div className="content-stretch flex flex-col h-[45px] items-start pt-[25px] relative shrink-0 w-full" data-name="Container">
+      <div aria-hidden="true" className="absolute border-[rgba(248,246,243,0.1)] border-solid border-t inset-0 pointer-events-none" />
+      <Paragraph10 />
+    </div>
+  );
+}
+
+function Container22() {
+  return (
+    <div className="h-[129px] relative shrink-0 w-full" data-name="Container">
+      <div className="content-stretch flex flex-col gap-[32px] items-start px-[32px] relative size-full">
+        <Container23 />
+        <Container26 />
+      </div>
+    </div>
+  );
+}
+
+function Footer() {
+  return (
+    <div className="absolute bg-[#1a2b4a] content-stretch flex flex-col h-[225px] items-start left-0 pt-[48px] top-[2227.19px] w-[1048px]" data-name="Footer">
+      <Container22 />
+    </div>
+  );
+}
+
+function RootLayout() {
+  return (
+    <div className="h-[2452.188px] relative shrink-0 w-full" data-name="RootLayout">
+      <Navigation />
+      <MainContent />
+      <Footer />
+    </div>
+  );
+}
+
+function Body() {
+  return (
+    <div className="content-stretch flex flex-col h-[772px] items-start relative shrink-0 w-[1048px]" data-name="Body">
+      <RootLayout />
+    </div>
+  );
+}
+
+export default function UxUiDesignerPortfolioWebsite() {
+  return (
+    <div className="bg-[#f8f6f3] content-stretch flex flex-col items-start relative size-full" data-name="UX/UI Designer Portfolio Website">
+      <Body />
+    </div>
+  );
+}

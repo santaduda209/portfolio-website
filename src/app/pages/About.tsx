@@ -74,7 +74,7 @@ export function About() {
 
               <div className="space-y-6 text-base text-[#1A2B4A]/68 leading-[24px]">
                 <p>
-                  I grew up in Jelgava, Latvia, drawing interiors and dreaming in colour. I studied design in Denmark, then followed my instincts to Zurich, where I spent a decade in luxury retail, from La Perla to Tasoni, curating spaces and stories for some of the world's most discerning clients.
+                  Hello. I grew up in Jelgava, Latvia, drawing interiors and dreaming in colour. I studied design in Denmark, then followed my instincts to Zurich, where I spent a decade in luxury retail, from La Perla to Tasoni, curating spaces and stories for some of the world's most discerning clients.
                 </p>
                 <p>
                   That world taught me something simple: good design is always about people. I carried that with me when I moved into UX.
